@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="Evidencia_3.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Evidencia_3"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Title="Sistema de Biblioteca">
+
+    <Window.SystemBackdrop>
+        <MicaBackdrop />
+    </Window.SystemBackdrop>
+
+    <Grid Margin="20" Background="Black">
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Width="300">
+            <TextBlock Text="Sistema de biblioteca" FontSize="24" FontWeight="Bold"
+                       HorizontalAlignment="Center" Margin="0,0,0,30"/>
+
+            <TextBox x:Name="txtUsuario" Header="Usuario" PlaceholderText="Ingresa su usuario"
+                     Margin="0,0,0,15"/>
+
+            <PasswordBox x:Name="txtPassword" Header="Contraseña:"
+                         PlaceholderText="Ingrese su contraseña" Margin="0,0,0,20"/>
+
+            <Button Content="Iniciar sesion" Click="BtnLogin_Click"
+                    Background="#0078d4" Foreground="White" FontSize="14"
+                    Height="40" Margin="0,0,0,10"/>
+
+            <TextBlock x:Name="txtMensaje" Foreground="Red" TextWrapping="Wrap"/>
+        </StackPanel>
+    </Grid>
+</Window>

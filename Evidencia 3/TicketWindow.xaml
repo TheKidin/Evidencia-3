@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="Evidencia_3.TicketWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Evidencia_3"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Title="TicketWindow">
+
+    <Window.SystemBackdrop>
+        <MicaBackdrop />
+    </Window.SystemBackdrop>
+
+    <Grid Background="#0f1419">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Border Grid.Row="0" Background="#1a1f2e" Padding="15" BorderBrush="#2d3748" BorderThickness="0,0,0,1">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <TextBlock Text="🎫" FontSize="20" Margin="0,0,10,0" Foreground="#63b3ed"/>
+                <TextBlock Text="Ticket de Compra" 
+                          Foreground="#e2e8f0" FontSize="18" FontWeight="SemiBold"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Contenido del Ticket -->
+        <Border Grid.Row="1" Margin="15" Background="#1e293b" CornerRadius="8" Padding="10">
+            <ScrollViewer>
+                <StackPanel x:Name="TicketContent" Margin="10">
+                    <!-- El contenido se genera dinámicamente -->
+                </StackPanel>
+            </ScrollViewer>
+        </Border>
+
+        <!-- Botones de Acción -->
+        <Border Grid.Row="2" Background="#1a1f2e" Padding="15" BorderBrush="#2d3748" BorderThickness="1,0,0,0">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="10">
+                <Button Content="🖨️ Imprimir" Click="BtnImprimir_Click"
+                       Background="#3182ce" Foreground="White" 
+                       Padding="15,8" BorderThickness="0" CornerRadius="6"
+                       FontWeight="SemiBold"/>
+                <Button Content="📄 Guardar PDF" Click="BtnGuardarPDF_Click"
+                       Background="#38a169" Foreground="White" 
+                       Padding="15,8" BorderThickness="0" CornerRadius="6"
+                       FontWeight="SemiBold"/>
+                <Button Content="❌ Cerrar" Click="BtnCerrar_Click"
+                       Background="#e53e3e" Foreground="White" 
+                       Padding="15,8" BorderThickness="0" CornerRadius="6"
+                       FontWeight="SemiBold"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
